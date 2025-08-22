@@ -16,7 +16,7 @@ const socialLinks = [
 ];
 export default function Header() {
   return (
-    <header className="relative">
+    <>
       <div className="bg-primary text-white flex items-center leading-7">
         <div className="container m-auto px-4 py-3 flex flex-col sm:flex-row justify-between">
           <div className="flex flex-wrap gap-x-6">
@@ -45,6 +45,6 @@ export default function Header() {
         </div>
       </div>
       <HeaderMenu />
-    </header>
+    </>
   );
 }
